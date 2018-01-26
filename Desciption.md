@@ -1,0 +1,3 @@
+## **Développement d'un site web pour le compte de l'association de la jeunesse Koldoise**
+
+L'association agit dans le domaine de l'action sociale, culturelle et éducative. Elle a pour but l’accompagnement social et éducatif de jeunes, elle vise à favoriser leur développement personnel ainsi que leur intégration dans la société en tant que citoyens actif critiques responsables et solidaires. Voila pour j'aimerai en tant que membre actif de cette association leur offrir cette plateforme qui mettrai en valeur leurs activités.
